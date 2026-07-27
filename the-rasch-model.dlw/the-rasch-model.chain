@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1674
+slug  : the-rasch-model
+seal  : 0fe4a5b60dcd2be69e3fc3750d7ad95f16ef01a5ecb47de362e0d8400b3b1beb
+prev  : 99a5809b761dff7b5b187ef593b144dc71bc6a76a0e944293fe24b81e27659d4
+link  : 74e4b13ad324a9518bcda28090a9f79949222cebdfbf4e3821af41a8b00a88bf
+head  : 74e4b13ad324a9518bcda28090a9f79949222cebdfbf4e3821af41a8b00a88bf
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
